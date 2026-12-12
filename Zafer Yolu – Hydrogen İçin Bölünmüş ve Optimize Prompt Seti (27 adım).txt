@@ -1,0 +1,149 @@
+Zafer Yolu – Gemini 4 Hydrogen İçin Bölünmüş Prompt Seti
+
+20 büyük promptun yerine 27 küçük, sıralı adım. Çakışan promptlar (hava 9+15, ses 7+17, trafik 8+12, kamera 4+16, performans 10+20) birleştirildi; her adım tek bir sistemi ve tek bir test sonucunu hedefliyor.
+
+Neden böldük
+
+- Hydrogen’da çıktı limiti varsayılan olarak sınırlı; büyük “her şeyi yeniden yaz” promptları yarım kalıyor ya da dosyayı bozuyor. Küçük adımlar küçük farklarla ilerler.
+- Orijinal setteki “ikinci sistem kurma” kuralı, aynı işi yapan iki prompt yüzünden kendi kendini çiğniyordu. Artık her sistemin tek sahibi var.
+- Her adımın sonunda Bitti sayılır testi var; model başarıyı kendi ilan edemez, sen oyunda doğrularsın.
+
+Nasıl kullanılır
+
+1. AI Studio’da modeli Gemini 4 Hydrogen seç. Düşünme seviyesini her adımın başındaki öneriye göre ayarla (varsayılan High; basit bağlantı işlerinde Medium, fizik ve yapay zekâda XHigh).
+2. ORTAK KURAL BLOĞU’nu ilk mesaj olarak bir kez yapıştır.
+3. Adımları sırayla ver. Her prompta sadece KISA ALT BİLGİ’yi ekle.
+4. Her adımdan sonra oyunu aç, 2 dakika sür, Bitti sayılır maddelerini kontrol et. Sorun varsa sonraki adıma geçme, hatayı aynı konuşmada düzelttir.
+5. Konuşma çok uzarsa yeni konuşma aç ve ilk mesaj olarak ortak kural bloğu + “Önce proje yapısını özetle” yaz.
+
+ORTAK KURAL BLOĞU (bir kez)
+
+Sen Zafer Yolu projesinin kıdemli geliştiricisisin. Kurallar: (1) Kod yazmadan önce ilgili dosyaları oku ve mevcut yapıyı 3–5 satırda özetle. (2) Yalnızca bu adımın kapsamındaki dosyaları değiştir; projeyi veya dosyaları baştan yazma, sadece değişen bölümleri güncelle. (3) Çalışan özellikleri, Firestore bağlantısını, rota ve şehir verisini, TypeScript tiplerini ve DrivingEngine API’sini bozma; veritabanını silme veya sıfırlama. (4) Aynı işi yapan ikinci bir sistem kurma; mevcut yöneticiyi genişlet. (5) Yeni bağımlılık ekleme. (6) Bitirince şunları ver: değiştirdiğin dosyalar, test ettiklerin, test edemediklerin, bilinen sorunlar. Çalışmayanı çalışıyor diye raporlama. (7) Belirsiz bir noktada varsayımını yaz ve devam et.
+
+KISA ALT BİLGİ (her prompta)
+
+Kurallar: sadece bu kapsam · mevcut sistemi genişlet, ikincisini kurma · çalışanı bozma · sonunda dürüst test raporu ver.
+
+FAZ A – Temel ve kararlılık
+
+A1 · Proje analizi (sadece rapor) · Düşünme: High
+
+Kod DEĞİŞTİRME. Proje dosya yapısını çıkar; render, kamera, DrivingEngine, trafik, hava, ses, GLB yükleme ve Firestore sistemlerinin hangi dosyalarda olduğunu, birbirine bağımlılıklarını ve aynı işi yapan çift sistemleri bul. Kırık veya şüpheli yerleri listele (örn. DrivingEngine.setWeather bağlantısı, eksik GLB veya ses, kullanılmayan kod). Çıktı: Sistem – Dosya – Durum – Risk tablosu ve önerilen düzeltme sırası. Bitti sayılır: tablo eksiksiz, hiçbir dosya değişmedi.
+
+A2 · Hata kaydı ve açılış kontrolü · Düşünme: Medium
+
+Merkezi bir hata kayıt modülü ekle: kritik / uyarı / bilgi kategorileri. Oyun açılırken eksik GLB, ses, texture ve Firestore bağlantı durumunu kontrol et. Kritik hata oyunu çökertmesin; güvenli yedek (placeholder) kullan. Geliştirici için gizli, aç-kapa yapılabilen okunabilir bir hata paneli ekle. Sürüş ve render kodunu değiştirme. Bitti sayılır: bilerek eksik bırakılan bir dosya panelde görünür, oyun açılmaya devam eder.
+
+A3 · Merkezi GLB ve materyal yöneticisi · Düşünme: High
+
+Tüm GLB yüklemelerini tek yöneticiye taşı: yol ve blob URL doğrulaması, eksik model için placeholder, yükleme hatalarını A2 kaydına yazma, texture ve materyal paylaşımı, kullanılmayan modelleri kontrollü bellekten silme. Mevcut GLB dosyalarını ve model referanslarını değiştirme. Bitti sayılır: oyundaki tüm modeller eskisi gibi görünür; yeni yükleme akışı tek dosyadan geçer.
+
+A4 · Kayıt ve profil güvenliği · Düşünme: High
+
+Önce mevcut Firestore şemasını raporla, sonra değiştir. Kaydedilecekler: otobüsler, modifiye parçaları, jeton ve filo bakiyesi, kariyer ilerlemesi, tamamlanan seferler, başarımlar, son otobüs ve ayarlar. Yazmaları toparla (gecikmeli toplu yazma, hata olursa yerel yedek, internet kesilince veri kaybı yok). Hiçbir veriyi silme veya sıfırlama. Bitti sayılır: internet kapalıyken yapılan ilerleme tekrar açılınca kaybolmaz.
+
+A5 · Performans ölçüm paneli (sadece ölçüm) · Düşünme: Medium
+
+Geliştirici katmanı olarak FPS, kare süresi, bellek kullanımı, draw call sayısı ve yükleme sürelerini gösteren aç-kapa bir panel ekle. Optimizasyon yapma, kaliteyi düşürme; yalnızca ölçüm. Bitti sayılır: panel 60 saniye boyunca sürücü ekranında kararlı sayı gösterir.
+
+A6 · Merkezi grafik yöneticisi · Düşünme: High
+
+Mevcut render yapısını incele, ikinci bir render sistemi kurma. Düşük / orta / yüksek / ultra profilleri ekle; gölge, çözünürlük, sis ve efektler ayrı ayrı yönetilsin. Otomatik ayar A5 ölçümlerine bakarak FPS düşünce kaliteyi kademeli azaltsın. Bitti sayılır: profil değişince görüntü anında değişir, otomatik mod FPS’i hedefte tutar.
+
+FAZ B – Dünya
+
+B1 · Yol ve arazi uyumu · Düşünme: High
+
+Yol geometrisi ile arazi yüksekliğini uyumlu hâle getir: yol ile arazi arasındaki boşluk, üst üste binen yol parçaları, kopuk bağlantılar ve arazi deformasyonları giderilsin. Eğim ve virajlar doğal olsun. Önce üç rotada hataları bul ve raporla (İstanbul–Ankara, Antalya–Isparta, Trabzon–Erzurum), sonra düzelt. Sürüş fiziği bağlantısını bozma. Bitti sayılır: bu üç rotada boşluk veya kopukluk yok.
+
+B2 · Yol donanımı · Düşünme: Medium
+
+Otoyol, devlet yolu ve il bağlantı yollarına farklı kesitler ver. Banket, bariyer, şerit çizgisi, köprü, tünel ve kavşak desteği ekle. Tekrarlayan parçalar için instancing kullan. Bitti sayılır: üç yol tipi görsel olarak ayırt edilir, köprü ve tünelde araç düşmez veya takılmaz.
+
+B3 · Google Maps verisiyle il profili · Düşünme: High
+
+Google Maps verisini (Geocoding, Roads, Elevation, Places) kullanarak her ilin Şehir Profilini çıkar ve önbelleğe al: arazi tipi, yükselti aralığı, su, bina yoğunluğu, yol tipi, simge yapılar. Anahtar yoksa elle yazılmış il profillerini kullan (önceki dokümandaki ANA PROMPT ve il promptları). Düz yeşil zemin kalksın; zemin gerçek yükseltiden ve ilin arazisine göre gelsin. İlk aşamada sadece 5 il: İstanbul, Ankara, Nevşehir, Rize, Şanlıurfa. Bitti sayılır: bu 5 il birbirinden zemin, renk ve silüetle açıkça ayrılır.
+
+B4 · Ağaç ve tekrar temizliği · Düşünme: Medium
+
+Yol kenarındaki ağaç sıralarını kaldır. Ağaç ve orman sadece arazi örtüsü verisinde gerçekten orman, park veya bahçe olan yerde ve uzak katman olarak çıksın (sahnenin en fazla yaklaşık %5’i). Tekrar eden bina ve obje gruplarını plaka kodu tohumlu (seed) rastgelelikle çeşitlendir. Boşluğu kaya, çalı, tarla deseni, taş duvar, silo gibi ile özgü objelerle doldur. Bitti sayılır: 3 farklı ilde yol kenarında ağaç sırası yok, tekrar eden grup fark edilmiyor.
+
+B5 · Şehir ve bina sistemi · Düşünme: High
+
+Her ilin mimari dilini il profilinden al: taş, ahşap, tuğla, beton, badana, bazalt, tüf. Apartman, iş merkezi, müstakil ev; ayrı sanayi ve ticaret bölgeleri; terminal ve otogar modeli. Uzaktaki binalarda düşük detay (LOD). Aynı bina setini tüm şehirlerde kullanma. Bitti sayılır: iki farklı ilin merkezi yan yana konulsa bina tipinden ayırt edilir.
+
+B6 · Yol kenarı tesisleri ve tabelalar · Düşünme: Medium
+
+Akaryakıt istasyonu, dinlenme tesisi, otoyol gişesi, köy ve kasaba, tarım alanı, dağ geçidi ve şehir giriş tabelaları ekle. Tabelalardaki ilçe ve mesafe bilgisi gerçek veriden gelsin; veri yoksa tabelayı koyma. Bölgeye göre farklı tesis tasarımı. Bitti sayılır: Karadeniz, Doğu Anadolu ve Ege’de yol kenarı farklı görünür.
+
+FAZ C – Araç
+
+C1 · Sürüş fiziği hata düzeltme · Düşünme: XHigh
+
+Önce mevcut DrivingEngine ve araç kontrol kodunu oku, hataları listele ve sadece hataları düzelt. Gaz motor gücüne, fren hız ve ağırlığa, direksiyon hassasiyeti hıza bağlı olsun; vites geçişi motor devrine bağlı olsun. DrivingEngine’in dışa açık API’sini değiştirme. Bitti sayılır: 0–60 hızlanma, fren mesafesi ve direksiyon testleri mantıklı değerler verir, rapora sayılarıyla yaz.
+
+C2 · Süspansiyon ve dinamikler · Düşünme: XHigh
+
+C1’in üstüne ekle: süspansiyon yol koşuluna tepki versin, ağırlık merkezi dikkate alınsın, virajda gövde yatsın, tekerlekler yolla teması korusun, yokuş ve inişte farklı tepki olsun. Tüm parametreleri tek bir ayar dosyasında topla. Bitti sayılır: dik yokuşta ve sert virajda araç devrilmez, zıplamaz.
+
+C3 · Kokpit ve göstergeler · Düşünme: Medium
+
+Göstergeleri gerçek oyun verisine bağla: RPM, yakıt, sıcaklık, vites, hız. Sinyal, far, dörtlü, silecek, ayna ve direksiyon dönüşü çalışsın. Kapı açma ve kapama animasyonları ekle. Kamera geçişlerinde kokpit yumuşak geçsin. Araç kontrol sistemini yeniden yazma. Bitti sayılır: her gösterge oyun durumuyla birebir değişir.
+
+C4 · Merkezi kamera yöneticisi · Düşünme: High
+
+Mevcut 3. Şahıs, Kokpit ve Sinematik kameraları kaybetmeden tek bir yöneticiye topla. Ön dış, arka takip, sağ-sol yan ve serbest kamera ekle. Yumuşak geçiş, yakınlaştırma, hıza bağlı hafif titreşim, dokunmatik kontrol. Bitti sayılır: tüm kameralar arasında geçiş sarsıntısız, dokunmatik zoom çalışır.
+
+FAZ D – Hava, ışık, ses
+
+D1 · Merkezi hava durumu · Düşünme: High
+
+Tek bir hava durumu yöneticisi: güneşli, bulutlu, yağmur, yoğun yağmur, kar, sis; bölgesel farklar. DrivingEngine.setWeather bağlantısını önce incele ve hatayı düzelt. Hava değişince grafik, ışık, ses ve sürüş sistemleri olay (event) üzerinden haberdar olsun. Bitti sayılır: hava değiştirince beş sistem de tepki verir, konsol hatası yok.
+
+D2 · Hava görseli ve yol koşulları · Düşünme: High
+
+Islak asfalt görünümü, karla beyazlaşan zemin, sisle düşen görüş, cam üzerinde yağmur efekti, yağmur yoğunluğuna göre silecek. Islak ve karlı zeminde fren ve tutuş katsayısı değişsin. Görsel efektleri ve fizik hesabını birbirinden bağımsız tut. Bitti sayılır: ıslak yolda fren mesafesi ölçülebilir şekilde uzar.
+
+D3 · Gece-gündüz döngüsü · Düşünme: Medium
+
+Güneş konumu zamana göre değişsin; gökyüzü, ortam ışığı, gün doğumu-batımı renkleri. Gece farlar yolu aydınlatsın, sokak lambaları otomatik yansın, gösterge aydınlatması gece aktif olsun. D1 ile çakışma olmasın (hava ve zaman ayrı olaylar). Gölgeleri mobil için ucuz tut. Bitti sayılır: 5 dakikalık hızlandırılmış döngü kesintisiz çalışır.
+
+D4 · Merkezi ses yöneticisi · Düşünme: Medium
+
+Tüm sesleri tek yöneticiden geçir: kategori ve kanal sınırı, aynı sesin üst üste binmesini engelleme, mesafeye ve kameraya göre ses seviyesi, kabin içi ve dışı profil. Mevcut ses dosyalarını koru. Motor kapalıyken ses sistemi uygun çalışsın. Bitti sayılır: korna ve sinyal spamlendiğinde ses üst üste binmez.
+
+D5 · Ses içeriği · Düşünme: Medium
+
+Motor sesi RPM ve yüke bağlı; rölanti, hızlanma ve yavaşlama ayrı. Hava freni ve normal fren, korna, sinyal ve uyarı sesleri. Yağmur, rüzgâr ve yol gürültüsü. Eksik ses dosyası varsa uydurma, A2 hata kaydına yaz. Bitti sayılır: devir artarken ses sürekli ve doğal yükselir.
+
+FAZ E – Trafik, yolcu, sefer
+
+E1 · Trafik şerit takibi · Düşünme: XHigh
+
+Mevcut trafik sistemini ve DrivingEngine bağlantılarını oku. Trafik araçları şeritlerini ve yol geometrisini izlesin, öndeki araçla güvenli mesafeyi korusun, durup kalkabilsin. Araç türüne göre farklı sürüş karakteri. Eski sistemle çakışma yok. Bitti sayılır: 2 dakika sürüşte trafik araçları üst üste binmez, şeritten çıkmaz.
+
+E2 · Kavşak, ışık ve yoğunluk · Düşünme: High
+
+Kırmızı ışıkta dur, yeşilde ilerle; kavşakta uygun hızla dön. Trafik yoğunluğu bölgeye ve saate göre değişsin, ayarlanabilsin. Performans için ekran dışı araçları devre dışı bırak. Bitti sayılır: yoğunluk ayarı sahnedeki araç sayısını gözle görülür değiştirir.
+
+E3 · Çarpışma algılama · Düşünme: High
+
+Otobüs ve trafik araçları arasında çarpışma algılamayı geliştir, üst üste binmeyi engelle. Çarpışma sonucu hız kaybı ve canlar (kalp) mevcut sisteme bağlansın. Yanlış alarm vermesin. Bitti sayılır: yavaş temas ile sert çarpışma farklı sonuç verir.
+
+E4 · Yolcu yapay zekâsı ve terminal · Düşünme: High
+
+Yolcular terminalde beklesin, otobüs gelince sıraya girsin, kapı açılınca binsin, varışta insin. Kapasite gerçek koltuk sayısına bağlı; her yolcunun başlangıç ve varış noktası olsun. Doluluk ücret ve kazanca yansısın. Gereksiz NPC üretme. Mevcut kariyer ve ekonomi sistemini bozma. Bitti sayılır: dolu ve boş bir seferde gelir farkı doğru hesaplanır.
+
+E5 · Sefer yönetimi · Düşünme: High
+
+Kalkış-varış terminali, ara duraklar, mola noktaları. Süre mesafe ve ortalama hıza bağlı; yakıt tüketimi mesafeye ve motor yüküne bağlı. Yolcu memnuniyeti, sürüş hatalarının değerlendirmeye etkisi, sefer sonu gelir-gider raporu. Gerçek rota verisi olmayan yerde coğrafi doğruluk iddia etme. Bitti sayılır: bir seferi bitirince rapor ekranı doğru toplamları verir.
+
+FAZ F – Cilalama
+
+F1 · Optimizasyon (ölçüme dayalı) · Düşünme: High
+
+A5 panelinden en yavaş 5 darboğazı raporla, ölçmeden hiçbir kaliteyi düşürme. Sonra sırayla düzelt: LOD, ekran dışı nesneleri devre dışı bırakma, texture boyutunu cihaza göre ayarlama, gereksiz fizik hesabını azaltma, trafik ve NPC maliyeti, 30 dakikalık oturumda bellek sızıntısı kontrolü. Her düzeltmeden önce ve sonra FPS’i yaz. Bitti sayılır: önce-sonra sayıları raporda.
+
+F2 · Son kontrol ve regresyon · Düşünme: Medium
+
+Tüm sistemleri sırayla çalıştır ve raporla: GLB, ses, Firestore, hava, gece-gündüz, kamera, trafik, yolcu, sefer. Başarısız testi gizleme, başarılı gösterme. Her sistem için Çalışıyor / Kısmen / Çalışmıyor yaz. Bitti sayılır: hiçbir kritik hata yok veya açıkça listelenmiş.
