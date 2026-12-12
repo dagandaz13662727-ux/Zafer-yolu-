@@ -1,0 +1,181 @@
+AD DOĞRULAMA RAPORU (Kasım 2026 web taraması)
+Kaynak liste 37. ilden (Hatay) itibaren konum adlarını içermiyordu; yalnızca açıklamalar vardı.
+A) EKSİKTİ, WEB'DEN ÇÖZÜLDÜ (+) : açıklama ile il gezi rehberleri eşleşti; yine de oyuna girmeden gözden geçir.
+B) TAHMİNİ KALANLAR (~) : bir ya da daha fazla makul aday var; sahip kararı gerekli. Alternatifler satır sonunda.
+C) Çakışma/öneri notları ilgili satırdadır.
+
+--- A) EKSİKTEN ÇÖZÜLEN (22) ---
+43 Kütahya #3 [ÇÖZÜLDÜ] Germiyan Sokağı (Tarihi Kütahya Evleri) — Geleneksel Osmanlı evleri ve tarihi kent dokusu.
+44 Malatya #2 [ÇÖZÜLDÜ] Levent Vadisi — Derin vadi, seyir terası ve kaya oluşumları.
+46 Kahramanmaraş #2 [ÇÖZÜLDÜ] Germanicia Antik Kenti (Mozaik Alanı) — Roma döneminden kalma taban mozaikleri.
+46 Kahramanmaraş #5 [ÇÖZÜLDÜ] Ali Kayası Cam Seyir Terası — Baraj gölüne bakan yüksek kaya oluşumu ve seyir noktası.
+48 Muğla #4 [ÇÖZÜLDÜ] Azmak Nehri (Kadın Azmağı, Akyaka) — Berrak kaynak suları ve tekne gezileri.
+52 Ordu #2 [ÇÖZÜLDÜ] Perşembe Yaylası — Menderesleri ve yeşil yayla manzarasıyla tanınır.
+52 Ordu #4 [ÇÖZÜLDÜ] Ulugöl Tabiat Parkı — Orman içindeki krater gölü.
+52 Ordu #5 [ÇÖZÜLDÜ] Hoynat Adası — Kuş yaşamı ve kıyı manzarasıyla dikkat çeken küçük ada.
+54 Sakarya #5 [ÇÖZÜLDÜ] Maden Deresi Şelalesi (Karasu) — Şelaleler, ormanlık alan ve eski maden kalıntıları.
+55 Samsun #3 [ÇÖZÜLDÜ] Amazon Köyü — Amazon efsaneleri temalı kültürel turizm alanı.
+55 Samsun #5 [ÇÖZÜLDÜ] Atakum Sahili — Uzun sahil şeridi, plajlar ve sosyal yaşam merkezi.
+56 Siirt #1 [ÇÖZÜLDÜ] İsmail Fakirullah Türbesi (Tillo) — Tarihi medreseler, türbeler ve İsmail Fakirullah kültürel mirası.
+56 Siirt #3 [ÇÖZÜLDÜ] Siirt Ulu Camii — Selçuklu döneminden izler taşıyan tarihi cami.
+59 Tekirdağ #2 [ÇÖZÜLDÜ] Uçmakdere — Yamaç paraşütü, sahil ve geleneksel köy dokusu.
+59 Tekirdağ #3 [ÇÖZÜLDÜ] Hora Feneri — Tarihi deniz feneri.
+64 Uşak #3 [ÇÖZÜLDÜ] Clandras Köprüsü — Tarihi taş kemer köprü ve doğal çevresi.
+71 Kırıkkale #1 [ÇÖZÜLDÜ] Ceritkale Kaya Mezarları — Kaya içine oyulmuş tarihi mezarlar ve arkeolojik kalıntılar.
+71 Kırıkkale #2 [ÇÖZÜLDÜ] Hasandede Camii ve Türbesi — Tarihi dini yapı ve ziyaret noktası.
+71 Kırıkkale #3 [ÇÖZÜLDÜ] Çeşnigir Köprüsü — Kızılırmak üzerinde tarihi taş köprü.
+73 Şırnak #3 [ÇÖZÜLDÜ] Finik Ören Yeri ve Kalesi — Tarihi kale, mağara ve yerleşim kalıntıları.
+76 Iğdır #3 [ÇÖZÜLDÜ] Ejder (Harmandöven) Kervansarayı — Tarihi İpek Yolu üzerindeki Selçuklu dönemi yapısı.
+79 Kilis #1 [ÇÖZÜLDÜ] Ravanda Kalesi — Yüksek tepede konumlanan tarihi kale.
+
+--- B) TAHMİNİ KALAN (123) ---
+31 Hatay #4 [TAHMİNİ] Payas Külliyesi — Osmanlı dönemi kervansaray ve külliye kompleksi.
+31 Hatay #5 [TAHMİNİ] Titus ve Vespasianus Tüneli — Roma döneminde dağ sularını yönlendirmek için açılmış dev tünel.
+32 Isparta #1 [TAHMİNİ] Eğirdir Gölü — Büyük tatlı su gölü, kıyı yerleşimleri ve su sporları.
+32 Isparta #2 [TAHMİNİ] Kuyucak Lavanta Tarlaları — Yaz aylarında mor lavanta tarlalarıyla ünlü.
+32 Isparta #3 [TAHMİNİ] Kovada Gölü Millî Parkı — Orman ve göl ekosistemi, doğa yürüyüşleri.
+33 Mersin #1 [TAHMİNİ] Kızkalesi — Denizin içindeki ada kalesi; Mersin'in simgelerinden.
+33 Mersin #2 [TAHMİNİ] Cennet ve Cehennem Obrukları — Büyük doğal çöküntüler ve mağara oluşumları.
+33 Mersin #3 [TAHMİNİ] Anamur (Mamure) Kalesi — Akdeniz kıyısındaki büyük Orta Çağ kalesi.
+33 Mersin #4 [TAHMİNİ] Narlıkuyu — Sahil yerleşimi, koylar ve Roma döneminden kalma mozaik yapısı.
+33 Mersin #5 [TAHMİNİ] Kanlıdivane Antik Kenti — Büyük obruk çevresine kurulmuş antik yerleşim.
+34 İstanbul #1 [TAHMİNİ] Ayasofya — Bizans ve Osmanlı tarihinin en önemli mimari eserlerinden.
+34 İstanbul #2 [TAHMİNİ] Galata Kulesi — Tarihi kule ve Haliç-İstanbul manzarası.
+34 İstanbul #3 [TAHMİNİ] Topkapı Sarayı — Osmanlı İmparatorluğu'nun uzun süre yönetim merkezi.
+34 İstanbul #4 [TAHMİNİ] Sultanahmet Camii — Mavi çinileri ve altı minaresiyle tanınan Osmanlı camisi.
+34 İstanbul #5 [TAHMİNİ] Boğaz Köprüsü — Boğaz'ın iki yakasını birbirine bağlayan simgesel köprü.
+35 İzmir #1 [TAHMİNİ] Konak Saat Kulesi — Konak Meydanı'nın ve şehrin simgesi.
+35 İzmir #2 [TAHMİNİ] Efes Antik Kenti — UNESCO Dünya Mirası; Celsus Kütüphanesi ve antik tiyatro.
+35 İzmir #3 [TAHMİNİ] Kadifekale (veya Çeşme Kalesi) — Tarihi kale ve liman çevresi.
+35 İzmir #4 [TAHMİNİ] Bergama Akropolü — Antik Pergamon kentinin yüksek kesimindeki tarihi yapılar.
+35 İzmir #5 [TAHMİNİ] Şirince — Taş evleri, tarihi sokakları ve kırsal mimarisi.
+36 Kars #1 [TAHMİNİ] Ani Örenyeri — UNESCO Dünya Mirası; Orta Çağ kent kalıntıları.
+36 Kars #2 [TAHMİNİ] Kars Kalesi — Şehrin tarihî siluetine hâkim kale.
+36 Kars #3 [TAHMİNİ] Çıldır Gölü (Arpaçay/Taşbaşı kıyısı) — Donmuş göl yüzeyi, kış balıkçılığı ve atlı kızak etkinlikleri.  [NOT: ÇAKIŞMA: Ardahan #2 ile aynı göl. SAHİP KARARI: ayrı kıyı noktası mı, yoksa Sarıkamış Katerina Av Köşkü mü?]
+37 Kastamonu #1 [TAHMİNİ] Kastamonu Kalesi — Şehir merkezine hâkim tarihi kale.
+37 Kastamonu #2 [TAHMİNİ] Valla Kanyonu — Derin uçurumları ve seyir terasları ile ünlü kanyon.
+37 Kastamonu #3 [TAHMİNİ] İnebolu — Geleneksel Karadeniz mimarisi ve tarihi liman yerleşimi.
+38 Kayseri #1 [TAHMİNİ] Erciyes Dağı Kayak Merkezi — Türkiye'nin önemli kayak ve dağcılık merkezlerinden.
+38 Kayseri #2 [TAHMİNİ] Hunat Hatun Külliyesi — Selçuklu döneminden cami, medrese ve hamam kompleksi.
+38 Kayseri #3 [TAHMİNİ] Gevher Nesibe Tıp Müzesi — Anadolu'nun önemli tarihi tıp merkezlerinden; müze olarak kullanılır.
+38 Kayseri #4 [TAHMİNİ] Kayseri Kalesi — Tarihi kale, meydan ve ticaret merkezi.
+38 Kayseri #5 [TAHMİNİ] Kapuzbaşı Şelaleleri — Yüksek kaya duvarlarından doğrudan dökülen kaynak şelaleleri.
+39 Kırklareli #3 [TAHMİNİ] Sokullu Mehmet Paşa Köprüsü (Lüleburgaz) — Tarihi taş kemer köprü.  [NOT: Alternatif: Cedid Ali Paşa Köprüsü (Babaeski)]
+40 Kırşehir #1 [TAHMİNİ] Caca Bey Medresesi — Selçuklu döneminde astronomi eğitimi verilen tarihi yapı.
+40 Kırşehir #2 [TAHMİNİ] Ahi Evran Külliyesi — Ahilik kültürünün önemli tarihî merkezi.
+40 Kırşehir #3 [TAHMİNİ] Seyfe Gölü — Flamingolar ve göçmen kuşlar için önemli sulak alan.
+41 Kocaeli #2 [TAHMİNİ] Ormanya Doğal Yaşam Parkı — Doğal yaşam parkı, yürüyüş alanları ve Hobbit evleri.
+41 Kocaeli #4 [TAHMİNİ] İzmit Saat Kulesi — Şehrin tarihi ve mimari simgelerinden.  [NOT: Alternatif: Çoban Mustafa Paşa Külliyesi (Gebze)]
+42 Konya #1 [TAHMİNİ] Mevlana Müzesi — Mevlana Celaleddin Rumi'nin türbesi ve müze kompleksi.
+42 Konya #2 [TAHMİNİ] Çatalhöyük — UNESCO Dünya Mirası; Neolitik dönem yerleşimi.
+42 Konya #3 [TAHMİNİ] Tuz Gölü — Beyaz tuz yüzeyi, tuz üretimi ve flamingolar.
+42 Konya #4 [TAHMİNİ] Sille — Tarihi taş evler, kiliseler ve geleneksel sokaklar.
+42 Konya #5 [TAHMİNİ] Alaaddin Tepesi ve Camii — Şehrin tarihi merkezindeki Selçuklu mirası.
+44 Malatya #3 [TAHMİNİ] Malatya Ulu Camii — Anadolu'daki önemli erken dönem Türk-İslam mimari eserlerinden.
+44 Malatya #4 [TAHMİNİ] Tohma Kanyonu / Gürpınar Şelalesi (Darende) — Doğal şelale ve kanyon manzarası.
+44 Malatya #5 [TAHMİNİ] Orduzu Kayısı Bahçeleri — Şehrin simgesi olan kayısı üretim alanları.
+45 Manisa #1 [TAHMİNİ] Sardes (Sart) Antik Kenti — Lidya Krallığı'nın başkenti; erken madeni para tarihiyle ünlü.
+45 Manisa #2 [TAHMİNİ] Spil Dağı Millî Parkı — Dağ manzaraları, ormanlar ve endemik bitkiler.
+45 Manisa #3 [TAHMİNİ] Muradiye Camii — Mimar Sinan tasarımı Osmanlı eseri.
+45 Manisa #4 [TAHMİNİ] Kula Volkanik Jeoparkı — Volkanik kaya ve aşınım oluşumları.
+45 Manisa #5 [TAHMİNİ] Aigai Antik Kenti — Antik Aiolis bölgesinin dağlık yerleşimlerinden.
+46 Kahramanmaraş #4 [TAHMİNİ] Yeşilgöz (veya Ilıca Kaplıcaları) — Mineral bakımından zengin doğal kaynak suları.  [NOT: Alternatif adaylar: Yeşilgöz Mesire Alanı, Ilıca Kaplıcaları]
+47 Mardin #1 [TAHMİNİ] Mardin Eski Şehir — Taş evleri, dar sokakları ve Mezopotamya manzarası.
+47 Mardin #2 [TAHMİNİ] Deyrulzafaran Manastırı — Süryani Ortodoks kültürünün önemli tarihi merkezi.
+47 Mardin #3 [TAHMİNİ] Kasımiye Medresesi — Tarihi eğitim yapısı ve geniş ova manzarası.
+47 Mardin #4 [TAHMİNİ] Dara Antik Kenti — Kaya mezarları, sarnıçlar ve antik kent kalıntıları.
+47 Mardin #5 [TAHMİNİ] Midyat Tarihi Konakları — Taş işlemeciliği ve geleneksel konak mimarisi.
+48 Muğla #1 [TAHMİNİ] Ölüdeniz — Turkuaz lagün, plaj ve yamaç paraşütü.
+48 Muğla #2 [TAHMİNİ] Bodrum Kalesi — Denizcilik tarihi ve Sualtı Arkeoloji Müzesi.
+48 Muğla #3 [TAHMİNİ] Kaunos Antik Kenti — Kaya mezarları, antik tiyatro ve liman kalıntıları.
+48 Muğla #5 [TAHMİNİ] Knidos Antik Kenti — İki limanlı antik kent ve deniz manzaralı kalıntılar.
+49 Muş #1 [TAHMİNİ] Malazgirt Meydan Muharebesi Millî Parkı — 1071 Malazgirt Savaşı'nın gerçekleştiği tarihi bölge.
+49 Muş #2 [TAHMİNİ] Murat Nehri — Bölgenin önemli akarsularından; doğal vadi ve kıyı manzaraları.
+49 Muş #3 [TAHMİNİ] Muş Kalesi — Şehrin tarihî geçmişini temsil eden kale kalıntıları.  [NOT: Alternatif: Malazgirt Kalesi (ancak #1 ile aynı bölge)]
+50 Nevşehir #1 [TAHMİNİ] Göreme Açık Hava Müzesi — UNESCO Dünya Mirası; kaya kiliseleri ve freskler.
+50 Nevşehir #2 [TAHMİNİ] Derinkuyu Yeraltı Şehri (veya Kaymaklı) — Çok katlı yer altı yaşam ve savunma sistemi.
+50 Nevşehir #3 [TAHMİNİ] Uçhisar Kalesi — Kapadokya'nın en yüksek seyir noktalarından biri.
+51 Niğde #1 [TAHMİNİ] Aladağlar Millî Parkı — Yüksek dağ zirveleri, vadiler ve dağcılık rotaları.
+51 Niğde #2 [TAHMİNİ] Eskigümüş Manastırı — Kaya içine oyulmuş manastır ve tarihi freskler.
+51 Niğde #3 [TAHMİNİ] Tyana (Kemerhisar) Antik Kenti — Roma dönemi su kemerleri ve antik yerleşim kalıntıları.
+53 Rize #1 [TAHMİNİ] Ayder Yaylası — Yayla turizmi, kaplıcalar ve dağ manzaraları.
+53 Rize #2 [TAHMİNİ] Zil Kale — Fırtına Vadisi'ne hâkim tarihi kale.
+53 Rize #3 [TAHMİNİ] Fırtına Vadisi Taş Köprüleri — Taş kemer köprüler, akarsu ve rafting güzergâhları.
+54 Sakarya #3 [TAHMİNİ] Taraklı Tarihi Evleri — Geleneksel Osmanlı evleri ve tarihi sokaklar.
+54 Sakarya #4 [TAHMİNİ] Sakarya İl Ormanı Tabiat Parkı — Mesire, bisiklet ve doğa turizmi alanı.  [NOT: Alternatif: Poyrazlar Gölü Tabiat Parkı]
+55 Samsun #1 [TAHMİNİ] Bandırma Vapuru Müzesi (veya 19 Mayıs anıtları) — Atatürk'ün Samsun'a gelişini ve Millî Mücadele başlangıcını temsil eder.
+57 Sinop #1 [TAHMİNİ] Sinop Kalesi ve Surları — Karadeniz kıyısındaki tarihi sur ve kale sistemi.
+57 Sinop #2 [TAHMİNİ] Hamsilos Koyu — Fiyordu andıran kıyı oluşumu ve doğal liman.
+57 Sinop #3 [TAHMİNİ] Sinop Tarihi Cezaevi — Tarihi hapishane binası ve müze.
+58 Sivas #1 [TAHMİNİ] Divriği Ulu Camii ve Darüşşifası — UNESCO Dünya Mirası; taş işçiliği ve mimarisiyle ünlü.
+58 Sivas #2 [TAHMİNİ] Gök Medrese (veya Çifte Minareli Medrese) — Selçuklu taş işçiliğinin önemli örneklerinden.
+58 Sivas #3 [TAHMİNİ] Balıklı Kaplıca (Kangal) — Doktor balıklarıyla tanınan termal tesis.
+59 Tekirdağ #5 [TAHMİNİ] Perinthos Antik Kenti — Antik liman kenti kalıntıları.  [NOT: Alternatif: Bisanthe (Barbaros)]
+60 Tokat #1 [TAHMİNİ] Tokat Kalesi — Şehre hâkim tarihi kale.
+60 Tokat #2 [TAHMİNİ] Ballıca Mağarası — Büyük damlataş oluşumları ve mağara galerileri.
+60 Tokat #3 [TAHMİNİ] Niksar Kalesi — Danişmendli ve sonraki dönemlerden izler taşıyan tarihi kale.
+61 Trabzon #1 [TAHMİNİ] Sümela Manastırı — Kayalık yamaç üzerine kurulmuş tarihi manastır.
+61 Trabzon #2 [TAHMİNİ] Uzungöl — Dağlar ve ormanlarla çevrili göl ve turizm merkezi.
+61 Trabzon #3 [TAHMİNİ] Ayasofya (Trabzon) — Bizans döneminden kalma tarihi mimari yapı.
+61 Trabzon #4 [TAHMİNİ] Atatürk Köşkü — Tarihi konak ve müze.
+61 Trabzon #5 [TAHMİNİ] Boztepe (Trabzon) — Şehir ve Karadeniz manzaralı seyir noktası.
+62 Tunceli #1 [TAHMİNİ] Munzur Vadisi Millî Parkı — Dağlar, akarsular, ormanlar ve zengin doğal yaşam.
+62 Tunceli #2 [TAHMİNİ] Munzur Gözeleri — Munzur Nehri'nin kaynaklarını oluşturan berrak su gözeleri.
+62 Tunceli #3 [TAHMİNİ] Pertek Kalesi — Keban Baraj Gölü üzerinde ada görünümündeki tarihi kale.
+63 Şanlıurfa #1 [TAHMİNİ] Göbekli Tepe — UNESCO Dünya Mirası; dünyanın bilinen en eski anıtsal tapınak alanlarından.
+63 Şanlıurfa #2 [TAHMİNİ] Balıklıgöl — Hz. İbrahim anlatılarıyla ilişkilendirilen kutsal ziyaret alanı.
+63 Şanlıurfa #3 [TAHMİNİ] Harran Evleri — Konik kubbeli geleneksel kerpiç evler.
+63 Şanlıurfa #4 [TAHMİNİ] Halfeti — Fırat kıyısındaki tarihi yerleşim; sular altında kalan yapılarıyla tanınır.
+63 Şanlıurfa #5 [TAHMİNİ] Şanlıurfa Kalesi — Balıklıgöl'e hâkim tarihi kale ve sütunlar.
+65 Van #1 [TAHMİNİ] Van Kalesi (Tuşpa) — Urartu döneminden kalma büyük kaya kalesi.
+65 Van #2 [TAHMİNİ] Akdamar Kilisesi — Van Gölü'nde tarihi Ermeni kilisesi ve kabartmaları.
+65 Van #3 [TAHMİNİ] Van Gölü — Türkiye'nin en büyük gölü; sodalı suyu ve geniş kıyı alanları.
+65 Van #4 [TAHMİNİ] Hoşap Kalesi — Tarihi taş kale ve görkemli giriş kapısı.
+65 Van #5 [TAHMİNİ] Muradiye Şelalesi — Bendimahi Çayı üzerinde doğal şelale.
+66 Yozgat #1 [TAHMİNİ] Yozgat Çamlığı Millî Parkı — Türkiye'nin ilk millî parkı; çam ormanları ve mesire alanları.
+66 Yozgat #2 [TAHMİNİ] Kerkenes (Pteria) — Antik Pteria yerleşimiyle ilişkilendirilen arkeolojik alan.
+66 Yozgat #3 [TAHMİNİ] Sarıkaya Roma Hamamı — UNESCO Dünya Mirası listesinde bulunan Roma dönemi termal yapısı.
+67 Zonguldak #1 [TAHMİNİ] Gökgöl Mağarası — Sarkıt, dikit ve yer altı galerileri.
+67 Zonguldak #2 [TAHMİNİ] Tieion (Filyos) Antik Kenti — Antik liman, tiyatro ve tarihi kalıntılar.
+67 Zonguldak #3 [TAHMİNİ] Cehennemağzı Mağaraları — Mitolojik anlatılarla ilişkilendirilen mağara kompleksi.
+70 Karaman #1 [TAHMİNİ] Karaman Kalesi — Şehir merkezinde yer alan tarihi kale.
+70 Karaman #2 [TAHMİNİ] Binbirkilise — Bizans döneminden kalma kilise ve yerleşim kalıntıları.
+70 Karaman #3 [TAHMİNİ] Manazan Mağaraları — Kayalara oyulmuş çok katlı tarihi yerleşim.
+73 Şırnak #2 [TAHMİNİ] Kasrik Boğazı — Kaya oluşumları ve akarsu manzarası.
+76 Iğdır #1 [TAHMİNİ] Iğdır Ovası'ndan Ağrı Dağı Manzarası — Ağrı Dağı'nın Iğdır ovasından görülen etkileyici kuzey yüzü.
+77 Yalova #1 [TAHMİNİ] Sudüşen Şelalesi — Ormanlık alandaki doğal şelale.
+77 Yalova #2 [TAHMİNİ] Yürüyen Köşk — Atatürk'ün talimatıyla taşınan tarihi köşk.
+77 Yalova #3 [TAHMİNİ] Yalova Termal Kaplıcaları — Tarihi hamamları ve sıcak su kaynaklarıyla ünlü bölge.
+78 Karabük #1 [TAHMİNİ] Safranbolu — UNESCO Dünya Mirası; geleneksel Osmanlı kent dokusu.
+78 Karabük #2 [TAHMİNİ] Yenice Ormanları — Zengin orman ekosistemi ve doğa yürüyüşleri.
+78 Karabük #3 [TAHMİNİ] Bulak Mencilis Mağarası — Sarkıt, dikit ve yer altı oluşumları.
+79 Kilis #2 [TAHMİNİ] Kilis Ulu Camii — Şehrin önemli tarihi ibadet yapılarından.
+79 Kilis #3 [TAHMİNİ] Oylum Höyük — Çok katmanlı eski yerleşim alanı ve arkeolojik kazı bölgesi.
+80 Osmaniye #3 [TAHMİNİ] Karasu Şelalesi (Düziçi) — Ormanlık alandaki doğal şelale ve dinlenme alanı.  [NOT: Alternatifler: Karaçay Şelalesi, Şarlak Şelalesi]
+
+--- D) TAHMİNDEN WEB'LE DOĞRULANAN (25) ---
+39 Kırklareli #1 [DOĞRULANDI] Dupnisa Mağarası
+39 Kırklareli #2 [DOĞRULANDI] İğneada Longoz Ormanları
+41 Kocaeli #1 [DOĞRULANDI] Kartepe
+41 Kocaeli #3 [DOĞRULANDI] Eskihisar Kalesi
+41 Kocaeli #5 [DOĞRULANDI] Ballıkayalar Tabiat Parkı
+43 Kütahya #1 [DOĞRULANDI] Kütahya Kalesi
+43 Kütahya #2 [DOĞRULANDI] Aizanoi Antik Kenti
+44 Malatya #1 [DOĞRULANDI] Arslantepe Höyüğü
+46 Kahramanmaraş #1 [DOĞRULANDI] Kahramanmaraş Kalesi
+46 Kahramanmaraş #3 [DOĞRULANDI] Yedikuyular Kayak Merkezi
+52 Ordu #1 [DOĞRULANDI] Boztepe
+52 Ordu #3 [DOĞRULANDI] Yason Burnu ve Kilisesi
+54 Sakarya #1 [DOĞRULANDI] Sapanca Gölü
+54 Sakarya #2 [DOĞRULANDI] Acarlar Longozu
+55 Samsun #2 [DOĞRULANDI] Amisos Tepesi (Pontus Kral Mezarları)
+55 Samsun #4 [DOĞRULANDI] Kızılırmak Deltası
+56 Siirt #2 [DOĞRULANDI] Botan Vadisi
+59 Tekirdağ #1 [DOĞRULANDI] Rákóczi Müzesi
+59 Tekirdağ #4 [DOĞRULANDI] Namık Kemal Evi ve Müzesi
+64 Uşak #1 [DOĞRULANDI] Ulubey Kanyonu
+64 Uşak #2 [DOĞRULANDI] Blaundos Antik Kenti
+73 Şırnak #1 [DOĞRULANDI] Cudi Dağı
+76 Iğdır #2 [DOĞRULANDI] Tuzluca Tuz Mağarası
+80 Osmaniye #1 [DOĞRULANDI] Karatepe-Aslantaş Açık Hava Müzesi
+80 Osmaniye #2 [DOĞRULANDI] Hierapolis-Kastabala Antik Kenti
